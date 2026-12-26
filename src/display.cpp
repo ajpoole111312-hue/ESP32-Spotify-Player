@@ -52,6 +52,7 @@ void display_init() {
     lv_init();
 
     tft.init();
+    tft.invertDisplay(true);
     tft.setRotation(1);
     tft.fillScreen(TFT_BLACK);
 
